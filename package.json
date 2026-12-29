@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "bun src/index.html",
     "bundle": "bun build ./src/index.html --outdir=dist --sourcemap --target=browser --minify --define:process.env.NODE_ENV='\"production\"' --env='PUBLIC_URL*'",
+    "postbundle": "bun scripts/word-oracle-page.ts",
     "start": "NODE_ENV=production bun src/index.html",
     "check:types": "bun tsc --noEmit"
   },
