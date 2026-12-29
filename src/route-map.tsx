@@ -5,6 +5,7 @@ import Foo from "./projects/foo/foo";
 import DungeonGenerator from "./projects/dungeon-generator";
 import DungeonCrawler from "./projects/dungeon-crawler";
 import Frontline from "./projects/frontline";
+import WordOracle from "./projects/word-oracle";
 import { Fab } from "@mui/material";
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 
@@ -19,6 +20,7 @@ export default function RouteMap() {
 					element={<App />}
 				/>
 				<Route path="frontline" element={<Frontline />} />
+				<Route path="word-oracle" element={<WordOracle />} />
 				<Route element={<ProjectLayout />}>
 					<Route
 						path="foo"

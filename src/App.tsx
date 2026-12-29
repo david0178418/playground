@@ -6,6 +6,9 @@ export default function App() {
 	return (
 		<Container>
 			<List>
+				<ListItem component={Link} to="/word-oracle">
+					<ListItemText>Word Oracle</ListItemText>
+				</ListItem>
 				<ListItem component={Link} to="/foo">
 					<ListItemText>
 						Link to Foo
